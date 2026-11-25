@@ -61,12 +61,12 @@ func sleepSeconds(seconds float64) {
 
 func randRClick() {
 	robotgo.Move(randCoords())
-	robotgo.Click("right", true)
-	sleepSeconds(1)
+	//robotgo.click("right", true)
+	//sleepseconds(1)
 	// get current mouse position
-	x, y := robotgo.Location()
-	robotgo.Move(x-10, y)
-	robotgo.Click()
+	//x, y := robotgo.Location()
+	//robotgo.Move(x-10, y)
+	//robotgo.Click()
 }
 
 func randCoords() (int, int) {
